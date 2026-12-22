@@ -48,3 +48,9 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 ## Acknowledgments
 - The Movie Database (TMDb) for providing the movie data and posters.
 - Streamlit for creating an easy-to-use web application framework.
+
+## Developer notes and limitations
+
+`app.py` loads the precomputed movie/similarity data and exposes a recommendation selection workflow with a third-party poster lookup. The notebook records the preparation workflow.
+
+Run only with trusted pickle artifacts; loading arbitrary pickle files can execute code. Review and rotate any previously embedded API configuration, move credentials to local secret configuration, and respect third-party API quotas and dataset attribution. Poster availability and similarity recommendations depend on the supplied data and provider; no live uptime, model-quality score or personalized accuracy is claimed.
